@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Expense Tracker</title>
+</head>
+<body>
+
+    <div class="header">
+        <h1 class="title">Welcome to Abdaal</h1>
+        <button class="expense-btn"><a href="expenses.html">View Expenses</a></button>
+        <button class="income-btn"><a href="income.html">View Income</a></button>
+    </div>
+
+    <div class="summary-cards">
+        <div class="card" id="expense-card">
+            <h1 class="card-title" id="expense-title">Expenses</h1>
+            <h3 class="card-amount" id="expense-amount">$300</h3>
+        </div>
+        <div class="card" id="income-card">
+            <h1 class="card-title" id="income-title">Income</h1>
+            <h3 class="card-amount" id="income-amount">$300</h3>
+        </div>
+        <div class="card" id="total-card">
+            <h1 class="card-title" id="total-title">Net Amount</h1>
+            <h3 class="card-amount" id="total-amount">$300</h3>
+        </div>
+    </div>
+
+    <div class="actions">
+        <form action="" class="expense-form" id="expense-form">
+            <label for="expense-title-input">Expense Title</label> <br>
+            <input type="text" id="expense-title-input" required><br>
+            <label for="expense-amount-input">Expense Amount</label> <br>
+            <input type="number" id="expense-amount-input" required><br>
+            <label for="expense-desc-input">Expense Description</label> <br>
+            <input type="text" id="expense-desc-input" required><br>
+            <label for="expense-month-input">Month</label> <br>
+            <input type="month" id="expense-month-input" required><br>
+            <button type="submit">Add Expense</button>
+        </form>
+        <form action="" class="income-form" id="income-form">
+            <label for="income-title-input">Income Title</label> <br>
+            <input type="text" id="income-title-input" required><br>
+            <label for="income-amount-input">Income Amount</label> <br>
+            <input type="number" id="income-amount-input" required><br>
+            <label for="income-desc-input">Income Description</label> <br>
+            <input type="text" id="income-desc-input" required><br>
+            <label for="income-month-input">Month</label> <br>
+            <input type="month" id="income-month-input" required><br>
+            <button type="submit">Add Income</button>
+        </form>
+    </div>
+    
+</body>
+
+<script src="main.js"></script>
+</html>
